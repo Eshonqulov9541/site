@@ -11,6 +11,7 @@ const existingFiles = new Map([
     ['9864-716a-dc7a-dbdf-86a1-9952-2937', '4211'],
     ['5071-526a-eab1-c5e5-5403-9514-6798', '9899'],
     ['4171-526a-eab1-c5e5-5403-9514-5904', '2597'],
+    ['8081-276b-0fdb-dece-65c4-2299-0236', '3777'],
 ]);
 function checkInput(lang, errorStr) {
     const input = document.getElementById('file-guid');
